@@ -2,6 +2,13 @@ Welcome to the ch01 wiki!
 
 * [What happens when you type www.google.com on your browser?](https://medium.com/@maneesha.wijesinghe1/what-happens-when-you-type-an-url-in-the-browser-and-press-enter-bb0aa2449c1a)
 
-# Javascript
+# Tuesday
+
+## Javascript
 * [Introduction](https://javascript.info/intro)
 * [Fundamentals](https://javascript.info/first-steps)
+
+# Thursday
+
+* [Arrays](https://www.geeksforgeeks.org/arrays-in-javascript/)
+* [For Loop](https://www.w3schools.com/js/js_loop_for.asp)
