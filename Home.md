@@ -27,5 +27,6 @@ Welcome to the ch01 wiki!
   * branch
   * merge
 * Javascript Objects - [methods](https://www.w3schools.com/js/js_objects.asp)
-* Modules (export/import)
-* ES6
+* [Modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules) (export/import)
+* [ES6](https://www.w3schools.com/js/js_es6.asp)
+* Create-React-App [CRA](https://github.com/facebook/create-react-app)
