@@ -12,3 +12,20 @@ Welcome to the ch01 wiki!
 
 * [Arrays](https://www.geeksforgeeks.org/arrays-in-javascript/)
 * [For Loop](https://www.w3schools.com/js/js_loop_for.asp)
+* [Javascript Objects](https://www.w3schools.com/js/js_objects.asp)
+
+# Sunday
+
+* Homework Review
+  * [mod operator]()
+  * [if-else]()
+  * readability
+* git/github
+  * local/remote repositories
+  * clone
+  * push/pull
+  * branch
+  * merge
+* Javascript Objects - [methods](https://www.w3schools.com/js/js_objects.asp)
+* Modules (export/import)
+* ES6
